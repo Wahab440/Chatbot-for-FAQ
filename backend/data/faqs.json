@@ -1,0 +1,602 @@
+[
+  {
+    "question": "What is this chatbot?",
+    "answer": "This is an AI-powered FAQ chatbot built with FastAPI and React."
+  },
+  {
+    "question": "How do I use it?",
+    "answer": "Type your question in the chat box and press Enter."
+  },
+  {
+    "question": "What technologies are used?",
+    "answer": "It uses Python, FastAPI, React, and NLP libraries."
+  },
+  {
+    "question": "Who created this project?",
+    "answer": "It was created as a full-stack AI demonstration project."
+  },
+  {
+    "question": "Can I add more FAQs?",
+    "answer": "Yes, edit the faqs.json file and add new entries."
+  },
+  {
+    "question": "Is it open source?",
+    "answer": "Yes, you can modify and reuse the code."
+  },
+  {
+    "question": "Does it support multiple languages?",
+    "answer": "Currently it supports English but can be extended."
+  },
+  {
+    "question": "How does the chatbot understand questions?",
+    "answer": "It uses NLP preprocessing and similarity matching."
+  },
+  {
+    "question": "What is NLP?",
+    "answer": "NLP stands for Natural Language Processing, which helps machines understand text."
+  },
+  {
+    "question": "What algorithm is used for matching?",
+    "answer": "Cosine similarity is used to find the closest FAQ match."
+  },
+  {
+    "question": "Does it learn automatically?",
+    "answer": "No, it matches questions based on predefined FAQs."
+  },
+  {
+    "question": "Can it be trained?",
+    "answer": "Yes, you can improve it by adding more FAQs."
+  },
+  {
+    "question": "Is internet required?",
+    "answer": "Only if the backend is hosted online."
+  },
+  {
+    "question": "Can I deploy it?",
+    "answer": "Yes, you can deploy it on any cloud server."
+  },
+  {
+    "question": "What is FastAPI?",
+    "answer": "FastAPI is a Python framework for building APIs quickly."
+  },
+  {
+    "question": "Why use React?",
+    "answer": "React makes UI interactive and component-based."
+  },
+  {
+    "question": "What is cosine similarity?",
+    "answer": "It measures similarity between two text vectors."
+  },
+  {
+    "question": "Is it case sensitive?",
+    "answer": "No, text is normalized before matching."
+  },
+  {
+    "question": "Can it handle spelling mistakes?",
+    "answer": "Basic version may struggle, but improvements can be added."
+  },
+  {
+    "question": "Does it store conversations?",
+    "answer": "Not unless you add database storage."
+  },
+  {
+    "question": "Can I add voice input?",
+    "answer": "Yes, by integrating speech recognition."
+  },
+  {
+    "question": "Can it speak responses?",
+    "answer": "Yes, using text-to-speech APIs."
+  },
+  {
+    "question": "Is it secure?",
+    "answer": "Yes, but production apps should add authentication."
+  },
+  {
+    "question": "Can it work offline?",
+    "answer": "Yes, if backend runs locally."
+  },
+  {
+    "question": "Is it mobile friendly?",
+    "answer": "Yes, if the UI is responsive."
+  },
+  {
+    "question": "What file stores FAQs?",
+    "answer": "faqs.json stores all questions and answers."
+  },
+  {
+    "question": "Can I change UI design?",
+    "answer": "Yes, modify the React components."
+  },
+  {
+    "question": "What format are FAQs stored in?",
+    "answer": "They are stored in JSON format."
+  },
+  {
+    "question": "Can I connect it to a database?",
+    "answer": "Yes, replace JSON with database queries."
+  },
+  {
+    "question": "Is it scalable?",
+    "answer": "Yes, with optimization and proper hosting."
+  },
+  {
+    "question": "Does it support AI training models?",
+    "answer": "Not by default but can be extended."
+  },
+  {
+    "question": "Can I integrate OpenAI API?",
+    "answer": "Yes, you can add it as an enhancement."
+  },
+  {
+    "question": "Is this rule-based or AI-based?",
+    "answer": "It is similarity-based AI matching."
+  },
+  {
+    "question": "What libraries are used for NLP?",
+    "answer": "NLTK or SpaCy can be used."
+  },
+  {
+    "question": "Does it require installation?",
+    "answer": "Yes, dependencies must be installed."
+  },
+  {
+    "question": "How do I run backend?",
+    "answer": "Run uvicorn main:app --reload."
+  },
+  {
+    "question": "How do I run frontend?",
+    "answer": "Use npm run dev."
+  },
+  {
+    "question": "Can I deploy frontend separately?",
+    "answer": "Yes, frontend and backend can be hosted separately."
+  },
+  {
+    "question": "Is it customizable?",
+    "answer": "Yes, fully customizable."
+  },
+  {
+    "question": "Can I change responses?",
+    "answer": "Yes, edit answers in JSON."
+  },
+  {
+    "question": "What happens if no match is found?",
+    "answer": "It returns a fallback message."
+  },
+  {
+    "question": "Can I change fallback message?",
+    "answer": "Yes, edit it in backend logic."
+  },
+  {
+    "question": "Does it support emojis?",
+    "answer": "Yes, text responses can include emojis."
+  },
+  {
+    "question": "Is login required?",
+    "answer": "No, unless you implement authentication."
+  },
+  {
+    "question": "Can multiple users chat at once?",
+    "answer": "Yes, if server handles concurrent requests."
+  },
+  {
+    "question": "Is it fast?",
+    "answer": "Yes, similarity search is quick."
+  },
+  {
+    "question": "Does it use machine learning?",
+    "answer": "It uses basic NLP techniques."
+  },
+  {
+    "question": "Can I add machine learning?",
+    "answer": "Yes, integrate ML models."
+  },
+  {
+    "question": "Does it store user data?",
+    "answer": "No by default."
+  },
+  {
+    "question": "Can I add analytics?",
+    "answer": "Yes, integrate tracking tools."
+  },
+  {
+    "question": "Is this production ready?",
+    "answer": "It can be with proper optimization."
+  },
+  {
+    "question": "Does it support APIs?",
+    "answer": "Yes, it communicates via REST API."
+  },
+  {
+    "question": "Can I change similarity threshold?",
+    "answer": "Yes, adjust it in backend settings."
+  },
+  {
+    "question": "Does it require GPU?",
+    "answer": "No, it runs on CPU."
+  },
+  {
+    "question": "Is it beginner friendly?",
+    "answer": "Yes, it's a simple project."
+  },
+  {
+    "question": "Can I use it for a company website?",
+    "answer": "Yes, after customization."
+  },
+  {
+    "question": "Can I add categories?",
+    "answer": "Yes, extend JSON structure."
+  },
+  {
+    "question": "Does it support context memory?",
+    "answer": "Not by default."
+  },
+  {
+    "question": "Can I add context awareness?",
+    "answer": "Yes, with conversation tracking."
+  },
+  {
+    "question": "Does it log errors?",
+    "answer": "Yes, if logging is enabled."
+  },
+  {
+    "question": "Can I change styling?",
+    "answer": "Yes, edit CSS or Tailwind classes."
+  },
+  {
+    "question": "Is dark mode available?",
+    "answer": "Optional but can be added."
+  },
+  {
+    "question": "Can it run locally?",
+    "answer": "Yes, both frontend and backend."
+  },
+  {
+    "question": "What is Vite?",
+    "answer": "Vite is a fast frontend build tool."
+  },
+  {
+    "question": "Can I use another framework?",
+    "answer": "Yes, you can use Angular or Vue."
+  },
+  {
+    "question": "Is JSON required?",
+    "answer": "No, you can use database instead."
+  },
+  {
+    "question": "Can I add search suggestions?",
+    "answer": "Yes, implement frontend logic."
+  },
+  {
+    "question": "Does it support real-time chat?",
+    "answer": "Yes, using WebSockets."
+  },
+  {
+    "question": "Can I add avatars?",
+    "answer": "Yes, update UI components."
+  },
+  {
+    "question": "Is it responsive?",
+    "answer": "Yes, if styled properly."
+  },
+  {
+    "question": "Can it handle long questions?",
+    "answer": "Yes, but accuracy may vary."
+  },
+  {
+    "question": "Does it remove stopwords?",
+    "answer": "Yes during preprocessing."
+  },
+  {
+    "question": "Does it lemmatize words?",
+    "answer": "Yes if enabled."
+  },
+  {
+    "question": "Can I disable preprocessing?",
+    "answer": "Yes, modify pipeline."
+  },
+  {
+    "question": "What is tokenization?",
+    "answer": "It splits text into words."
+  },
+  {
+    "question": "What is lemmatization?",
+    "answer": "It converts words to root form."
+  },
+  {
+    "question": "What are stopwords?",
+    "answer": "Common words like is, the, and."
+  },
+  {
+    "question": "Does it support punctuation removal?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I change NLP library?",
+    "answer": "Yes, switch between NLTK or SpaCy."
+  },
+  {
+    "question": "Is similarity accurate?",
+    "answer": "Yes for simple FAQs."
+  },
+  {
+    "question": "Can I add synonyms support?",
+    "answer": "Yes, by enhancing preprocessing."
+  },
+  {
+    "question": "Can it answer outside FAQs?",
+    "answer": "No, only predefined questions."
+  },
+  {
+    "question": "Does it support fuzzy matching?",
+    "answer": "Basic matching only."
+  },
+  {
+    "question": "Can I add fuzzy search?",
+    "answer": "Yes, integrate fuzzywuzzy library."
+  },
+  {
+    "question": "Can it handle slang?",
+    "answer": "Not well unless trained."
+  },
+  {
+    "question": "Does it support API authentication?",
+    "answer": "Optional."
+  },
+  {
+    "question": "Can I deploy on AWS?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I deploy on Heroku?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I deploy on Vercel?",
+    "answer": "Frontend can be hosted there."
+  },
+  {
+    "question": "Does backend need hosting?",
+    "answer": "Yes for public access."
+  },
+  {
+    "question": "Can I integrate database logging?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I track user questions?",
+    "answer": "Yes with logging."
+  },
+  {
+    "question": "Can it handle thousands of FAQs?",
+    "answer": "Yes with optimization."
+  },
+  {
+    "question": "How to improve performance?",
+    "answer": "Precompute vectors and cache results."
+  },
+  {
+    "question": "Is it lightweight?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Does it support RESTful design?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add GraphQL?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Is code modular?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Is error handling included?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Does it validate input?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I use TypeScript frontend?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add animations?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Does it support themes?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add sound notifications?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I integrate chatbot into website?",
+    "answer": "Yes via iframe or component."
+  },
+  {
+    "question": "Is installation difficult?",
+    "answer": "No."
+  },
+  {
+    "question": "Is documentation included?",
+    "answer": "Yes if provided."
+  },
+  {
+    "question": "Can I add help button?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add onboarding guide?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Does it support API testing?",
+    "answer": "Yes with Postman."
+  },
+  {
+    "question": "Can I change endpoint URL?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I rename variables?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add authentication tokens?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add rate limiting?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Is it extensible?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add AI model later?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add conversation history?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Does it support session tracking?",
+    "answer": "Optional."
+  },
+  {
+    "question": "Can I add feedback buttons?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I track satisfaction score?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I export logs?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Does it support JSON responses?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add CSV export?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Does it support API versioning?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I change port?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I run multiple instances?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Does it support Docker?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I containerize it?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Is it cloud ready?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add monitoring?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Does it support logs dashboard?",
+    "answer": "Yes if implemented."
+  },
+  {
+    "question": "Can I add admin panel?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I update FAQs from UI?",
+    "answer": "Yes with backend endpoint."
+  },
+  {
+    "question": "Can I add login system?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I connect MongoDB?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I connect MySQL?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I connect PostgreSQL?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add caching?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Does it support Redis?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I scale horizontally?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I deploy with Docker Compose?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add CI/CD?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I use GitHub Actions?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add testing?",
+    "answer": "Yes with pytest."
+  },
+  {
+    "question": "Does it support unit tests?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add integration tests?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I monitor uptime?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Can I add notifications?",
+    "answer": "Yes."
+  },
+  {
+    "question": "Is it good for portfolio?",
+    "answer": "Yes, it's a great demo project."
+  },
+  {
+    "question": "Is this project beginner friendly?",
+    "answer": "Yes, it's designed for learning full-stack AI."
+  }
+]
